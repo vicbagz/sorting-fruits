@@ -1,0 +1,22 @@
+let fruit = ["🍎", "🍊", "🍎", "🍎", "🍊"];
+let appleShelf = document.getElementById("apple-shelf");
+let orangeShelf = document.getElementById("orange-shelf");
+
+// Create a function that puts the apples onto the appleShelf
+// and the oranges onto the orangeShelf. Use a for loop,
+// a conditional statement, and the textContent property.
+
+// appleShelf.textContent = fruit[0] + fruit[2] + fruit[3];
+// orangeShelf.textContent = fruit[1] + fruit[4];
+
+function sortFruit() {
+  for (let i = 0; i < fruit.length; i++) {
+    if (fruit[i] === "🍎") {
+      appleShelf.textContent += "🍎";
+    } else {
+      orangeShelf.textContent += "🍊";
+    }
+  }
+}
+
+sortFruit();
